@@ -8,7 +8,7 @@ Large amounts of information exist as unstructured text, such as news articles, 
 ### DESIGN STEPS:
 Steps
 Paste the whole script into one cell and run it. The first line installs packages only if missing, and yours are already installed from the last script.
-Wait about a minute on the first run. The test call ner("My name is Sujal...") downloads dslim/bert-base-NER (roughly 400 MB) and loads it. Later runs use the cached copy.
+Wait about a minute on the first run. The test call ner("My name is SriRam...") downloads dslim/bert-base-NER (roughly 400 MB) and loads it. Later runs use the cached copy.
 Check the console output. It should print the detected entities (see below).
 Open the app. Gradio will print a local URL. In your JupyterHub-style notebook, localhost points at your own computer, so the inline preview may stay blank. Use the proxy URL instead:
 https://<your-hub-host>/user/<your-username>/proxy/7860/
